@@ -167,15 +167,3 @@ Alp “Chuky” Tekbıçak
 
 Bu script kişisel ve ticari projelerde serbestçe kullanılabilir.
 Satış veya dağıtım yapılacaksa geliştirici bilgisi korunmalıdır.
-
-İstersen bir sonraki adımda:
-
-install.sh + uninstall.sh
-
-logrotate config
-
-panel update modülü
-
-cron auto-fix
-
-hazırlayabilirim.
